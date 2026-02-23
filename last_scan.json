@@ -1,0 +1,84 @@
+{
+    "timestamp": "2026-02-23 23:43:24",
+    "system": {
+        "cpu_model": "AMD Ryzen 7 7730U with Radeon Graphics",
+        "cpu_usage_pct": 3.8,
+        "ram_usage_pct": 78.1,
+        "ram_available_gb": 3.36,
+        "system_uptime": "60.02 hours"
+    },
+    "top_5_apps": [
+        {
+            "name": "Code.exe",
+            "ram_pct": 5.8
+        },
+        {
+            "name": "MemCompression",
+            "ram_pct": 4.7
+        },
+        {
+            "name": "chrome.exe",
+            "ram_pct": 4.7
+        },
+        {
+            "name": "chrome.exe",
+            "ram_pct": 4.4
+        },
+        {
+            "name": "Code.exe",
+            "ram_pct": 3.7
+        }
+    ],
+    "thermals": {
+        "temp_c": "N/A",
+        "fan_rpm": "Hardware Locked (OEM Managed)"
+    },
+    "battery_health": {
+        "current_pct": 36,
+        "is_plugged": false,
+        "design_capacity": 35188,
+        "full_charge_capacity": 32886,
+        "wear_level_pct": -6.54
+    },
+    "disk_performance": {
+        "ssd_smart_status": "Healthy (WMI Verified)",
+        "free_gb": 216.11,
+        "usage_pct": 5.7,
+        "read_latency_ms": 0,
+        "write_latency_ms": 0
+    },
+    "faulty_drivers": [
+        {
+            "name": "USB Composite Device",
+            "error_code": 38,
+            "status": "Error"
+        }
+    ],
+    "recent_logs": [
+        {
+            "type": "Info",
+            "source": "Microsoft-Windows-Kernel-General",
+            "time": "Mon Feb 23 23:27:09 2026"
+        },
+        {
+            "type": "Info",
+            "source": "Microsoft-Windows-Kernel-General",
+            "time": "Mon Feb 23 22:41:07 2026"
+        },
+        {
+            "type": "Info",
+            "source": "Microsoft-Windows-Kernel-General",
+            "time": "Mon Feb 23 22:39:04 2026"
+        },
+        {
+            "type": "Info",
+            "source": "Microsoft-Windows-Kernel-General",
+            "time": "Mon Feb 23 22:39:04 2026"
+        },
+        {
+            "type": "Info",
+            "source": "Microsoft-Windows-Kernel-General",
+            "time": "Mon Feb 23 22:39:04 2026"
+        }
+    ]
+}
